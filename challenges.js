@@ -92,9 +92,8 @@ return true
 
 // ✍️ Stretch: solve it here ✍️
 
-function getInitials("Fatuma", "Ali")
-return ( F.A)
-
+function getInitials (fatuma" + "Ali")
+return ("F.A")
 
 
 /* ============================================================
