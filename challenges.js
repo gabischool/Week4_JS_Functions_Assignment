@@ -19,6 +19,12 @@
 // ✍️ Solve it here ✍️
 
 
+function greetUser(name){
+ return "Hello," + Fatuma + "!";
+
+   return "Hello," + Asha + "!";
+}
+
 
 
 /* ------------------------------------------------------------
@@ -33,8 +39,11 @@
 
 // ✍️ Solve it here ✍️
 
-
-
+Function = calculateTip (50 , 20){
+   return 50 * (20% / 100)
+} calculateTip ( 80 ,15){
+   return 80 * (15% /100)
+}
 
 /* ------------------------------------------------------------
    Task 3: celsiusToFahrenheit(c) 🌡️
@@ -48,6 +57,9 @@
 
 // ✍️ Solve it here ✍️
 
+Function = celsiusToFahrenheit
+ return ((0 * 9)/5+ 32)
+ return ((100 * 9)/5 + 32)
 
 
 
@@ -63,7 +75,12 @@
 
 // ✍️ Solve it here ✍️
 
-
+const isAdult = (18) => {
+if age >= 20
+return true
+} else {
+   return false
+}
 
 
 /* ------------------------------------------------------------
@@ -75,6 +92,8 @@
 
 // ✍️ Stretch: solve it here ✍️
 
+function getInitials("Fatuma", "Ali")
+return ( F.A)
 
 
 
@@ -84,7 +103,7 @@
    ============================================================ */
 
 console.log("=== Task 1: greetUser ===");
-console.log(greetUser("Fatuma"));   // → "Hello, Fatuma!"
+console.log(greetUser("Fatuma"));   // → "Hello, Fatuma!"live
 console.log(greetUser("Asha"));     // → "Hello, Asha!"
 
 console.log("\n=== Task 2: calculateTip ===");
