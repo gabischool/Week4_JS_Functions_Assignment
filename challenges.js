@@ -76,7 +76,7 @@ Function = celsiusToFahrenheit
 // ✍️ Solve it here ✍️
 
 const isAdult = (18) => {
-if age >= 20
+if 18 >= 20
 return (true)
 } else {
    return false
