@@ -39,10 +39,10 @@ function greetUser(name){
 
 // ✍️ Solve it here ✍️
 
-Function = calculateTip (50 , 20){
-   return 50 * (20% / 100)
+Function = calculateTip (50 , 20) {
+   return 50 * (20% / 100%)
 } calculateTip ( 80 ,15){
-   return 80 * (15% /100)
+   return 80 * (15% / 100%)
 }
 
 /* ------------------------------------------------------------
@@ -75,11 +75,13 @@ Function = celsiusToFahrenheit
 
 // ✍️ Solve it here ✍️
 
-const isAdult = (18) => {
-if 18 >= 20
-return (true)
-} else {
-   return false
+const isAdult = (20) => {
+if age >= 18
+return true;
+
+}
+else {
+   return false;
 }
 
 
@@ -95,6 +97,7 @@ return (true)
 function getInitials (fatuma" + "Ali")
 return ("F.A")
 
+getInitials(Fatma,Ali)
 
 /* ============================================================
    👇 TEST CODE — DO NOT EDIT 👇
