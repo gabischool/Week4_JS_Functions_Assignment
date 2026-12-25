@@ -39,11 +39,13 @@ function greetUser(name){
 
 // ✍️ Solve it here ✍️
 
-Function = calculateTip (50 , 20) {
-   return 50 * (20% / 100%)
+Function =calculateTip (50 , 20) {
+   return 50 * (20% / 100)
 } calculateTip ( 80 ,15){
-   return 80 * (15% / 100%)
+   return 80 * (15% / 100 )
 }
+calculateTip(50*(0.2/100))
+calculateTip(80*0.15/100)
 
 /* ------------------------------------------------------------
    Task 3: celsiusToFahrenheit(c) 🌡️
@@ -61,6 +63,8 @@ Function = celsiusToFahrenheit
  return ((0 * 9)/5+ 32)
  return ((100 * 9)/5 + 32)
 
+celsiusToFahrenheit()
+
 
 /* ------------------------------------------------------------
    Task 4: isAdult(age) 🎂
@@ -74,13 +78,13 @@ Function = celsiusToFahrenheit
 
 // ✍️ Solve it here ✍️
 
-const isAdult = (20) => {
-if age >= 18
-return true;
-}
-else {
+const isAdult = (age) => {
+if(age >=  18)
+ return  true;
+}; else {
+
    return false;
-}
+};
 
 
 /* ------------------------------------------------------------
